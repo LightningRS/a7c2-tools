@@ -13,7 +13,7 @@ import zipfile
 import uuid
 from .paths import ROOT,data_root
 
-VERSION='13.59'
+VERSION='13.69'
 
 
 def executable(folder,platform=None):
